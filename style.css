@@ -1,0 +1,140 @@
+
+/* Start Variable */
+
+:root {
+ --primary-color: rgb(23, 178, 206);
+}
+
+/* End Variable */
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: gray;
+}
+
+.container {
+    width: calc(100% - 60px);
+    min-height: 100vh;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color: rgb(63, 62, 62);
+    color: white;
+    font-family: "Lato", sans-serif;
+}
+
+/* Start Nav Bar */
+
+.container .navbar {
+    width: calc(100% - 60px);
+    height: 50px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 40px;
+}
+
+.container .navbar .logo {
+    font-weight: 800;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.container .navbar .logo span {
+    color: var(--primary-color);
+}
+
+.container .navbar ul {
+    width: 600px;
+    height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;  
+}
+
+.container .navbar ul li {
+    width: 110px;
+    list-style: none;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.container .navbar ul li:hover {
+    color: var(--primary-color);
+}
+
+.li-active {
+    color: var(--primary-color);
+}
+
+.container .navbar ul li:hover .line {
+    width: 20px;
+    height: 3px;
+    background-color: var(--primary-color);
+    position: absolute;
+    bottom: -10px;
+    right: 45px;
+}
+
+/* End Nav Bar */
+
+/* Start Home */
+.container .home {
+    background-color: rgb(49, 15, 1);
+    width: calc(100% - 80px);
+    min-height: calc(100vh - 130px);
+    padding: 40px;
+}
+
+.container .home .title {
+    width: 100%;
+    text-align: center;
+    font-family: "Mozilla Headline", sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+}
+
+.container .home .sub-title {
+    
+}
+
+/* End Home */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
